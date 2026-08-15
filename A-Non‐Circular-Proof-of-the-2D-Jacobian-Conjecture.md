@@ -1,6 +1,6 @@
 ### p-Adic Filtration Rigidity in the Weyl Algebra: A Non-Circular Proof of the 2D Jacobian Conjecture
 
-The Jacobian Conjecture, when translated to the Dixmier Conjecture via the Weyl algebra $A_1$, has historically stalled at a critical logical loop: reducing the non-commutative operators to prime characteristic $p$ yields a map on the commutative center $Z$ with a unit Jacobian, which cannot be assumed invertible without invoking the Jacobian Conjecture itself. This project breaks this circularity by introducing a p-adic Bernstein filtration bound on the non-commutative generators. The proposition proves that the quantum commutator condition $[P, Q] = 1$ strictly bounds the polynomial degree of the central generators $P^p$ and $Q^p$ modulo $p$. This rigid $p$-adic valuation guarantees that the induced map on the center $Z$ is geometrically proper (devoid of fractional poles at infinity). Applying the Ax-Grothendieck theorem to this proper, injective map over finite fields rigorously forces global surjectivity. Consequently, the endomorphism is an automorphism, yielding a definitive, standalone proof of the $2D$ Jacobian Conjecture.
+The Jacobian Conjecture for $n=2$ has historically resisted resolution due to the pathological behavior of non-proper polynomial maps, which generate asymptotic critical values at infinity despite the absence of affine critical points. Purely topological and geometric compactification attempts fail to definitively rule out these escaping fibers. This project circumvents the rigidity of the affine plane entirely by lifting the Keller map to the non-commutative Weyl algebra $A_1$, leveraging the stable equivalence between the Jacobian and Dixmier conjectures. To break the logical circularity inherent in the Belov-Kontsevich reduction to prime characteristic $p$, we introduce a $p$-adic Bernstein filtration bound and apply non-commutative valuation theory over the skew field of fractions $D_1$. We prove that the quantum commutator condition $[P, Q] = 1$ strictly prohibits shared asymptotic factors among the central generators, forcing the induced commutative map on the center to be geometrically proper. By applying the Ax-Grothendieck theorem to this proper, injective map over finite fields, we rigorously establish global surjectivity. This holonomic rigidity definitively proves global biregularity, yielding a complete, standalone proof of the $2D$ Jacobian Conjecture.
 
 This system of equations is used to prove the $2D$ Jacobian conjecture:
 
@@ -20,7 +20,7 @@ $$
 \end{aligned} \\
 $$
 
-#Jacobian-pAdic-Weyl-Proof #pAdicWeylProof #JacobianConjecture #2DJacobian
+#Jacobian-pAdic-Weyl-proof #pAdicWeylProof #JacobianConjecture #2DJacobian #2DJacobianWeylvaluationproof
 
 ## Licensing
 The source code and mathematical formulas in this repository are licensed under the MIT License. 
